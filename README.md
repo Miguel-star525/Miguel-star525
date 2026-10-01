@@ -92,6 +92,17 @@ Atualmente, estou explorando as diversas possibilidades do desenvolvimento web, 
   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" 
   />
 
+<!--
+  <img
+    align="left"
+    alt="Spring Boot"
+    title="Spring Boot"
+    width="30px"
+    style="padding-right: 10px"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" 
+  />
+  -->
+
   <img 
     align="left"
     alt="C"
@@ -159,7 +170,7 @@ Atualmente, estou explorando as diversas possibilidades do desenvolvimento web, 
 <br/>
 <br/>
 
-<!--
+
 ### 📊 Estatísticas
 
 </p> 
@@ -177,4 +188,4 @@ Atualmente, estou explorando as diversas possibilidades do desenvolvimento web, 
   style="padding-right: 10px;"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miguel-star525&show_icons=true&theme=blue_navy&include_all_commits=true&custom_title=Tecnologias&layout=donut"
 />
--->
+
