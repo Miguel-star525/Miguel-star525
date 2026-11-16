@@ -9,7 +9,8 @@ Estudo desenvolvimento web e aprendo a programar na prática. Estou construindo 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caiomiguelmartins/)
 [![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:caiomiguel151104@gmail.com)
 
-📄 [Baixar currículo (PDF)]()
+📄 [Baixar currículo (PDF)](https://github.com/user-attachments/files/34912456/CV_CAIO_MIGUEL_MARTINS_ALVES.pdf)
+
 
 ---
 
